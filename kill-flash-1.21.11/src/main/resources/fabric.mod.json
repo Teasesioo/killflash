@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "killflash",
+  "version": "${version}",
+  "name": "Kill Flash",
+  "description": "Adds a crisp white screen flash effect when you kill a player or mob.",
+  "authors": [
+    "KillFlash"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.killflash.KillFlashClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
